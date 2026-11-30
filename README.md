@@ -3,10 +3,10 @@
 This is a [Kodi](https://kodi.tv) screensaver addon.
 
 [![License: GPL-2.0-or-later](https://img.shields.io/badge/License-GPL%20v2+-blue.svg)](LICENSE.md)
-[![Build and run tests](https://github.com/xbmc/screensaver.shadertoy/actions/workflows/build.yml/badge.svg?branch=Nexus)](https://github.com/xbmc/screensaver.shadertoy/actions/workflows/build.yml)
-[![Build Status](https://dev.azure.com/teamkodi/binary-addons/_apis/build/status/xbmc.screensaver.shadertoy?branchName=Nexus)](https://dev.azure.com/teamkodi/binary-addons/_build/latest?definitionId=48&branchName=Nexus)
-[![Build Status](https://jenkins.kodi.tv/view/Addons/job/xbmc/job/screensaver.shadertoy/job/Nexus/badge/icon)](https://jenkins.kodi.tv/blue/organizations/jenkins/xbmc%2Fscreensaver.shadertoy/branches/)
-<!--- [![Build Status](https://ci.appveyor.com/api/projects/status/github/xbmc/screensaver.shadertoy?branch=Nexus&svg=true)](https://ci.appveyor.com/project/xbmc/screensaver-shadertoy?branch=Nexus) -->
+[![Build and run tests](https://github.com/xbmc/screensaver.shadertoy/actions/workflows/build.yml/badge.svg?branch=Q)](https://github.com/xbmc/screensaver.shadertoy/actions/workflows/build.yml)
+[![Build Status](https://dev.azure.com/teamkodi/binary-addons/_apis/build/status/xbmc.screensaver.shadertoy?branchName=Q)](https://dev.azure.com/teamkodi/binary-addons/_build/latest?definitionId=48&branchName=Q)
+[![Build Status](https://jenkins.kodi.tv/view/Addons/job/xbmc/job/screensaver.shadertoy/job/Q/badge/icon)](https://jenkins.kodi.tv/blue/organizations/jenkins/xbmc%2Fscreensaver.shadertoy/branches/)
+<!--- [![Build Status](https://ci.appveyor.com/api/projects/status/github/xbmc/screensaver.shadertoy?branch=Q&svg=true)](https://ci.appveyor.com/project/xbmc/screensaver-shadertoy?branch=Q) -->
 
 ## Build instructions
 
